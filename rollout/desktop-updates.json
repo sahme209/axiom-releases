@@ -5,6 +5,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Dec 5 release, offered to everyone now"
+    },
+    "0.1.37": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Dec 5 evening release, offered to everyone now"
     }
   }
 }
