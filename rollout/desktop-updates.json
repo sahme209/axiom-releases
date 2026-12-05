@@ -1,0 +1,10 @@
+{
+  "schema": "v19.desktop-update-rollout/1",
+  "releases": {
+    "0.1.36": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Dec 5 release, offered to everyone now"
+    }
+  }
+}
