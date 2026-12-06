@@ -10,6 +10,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Dec 5 evening release, offered to everyone now"
+    },
+    "0.1.38": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Release 3 (Dec 6): website 9814fb2 and desktop 0.1.38 verified; offer to everyone"
     }
   }
 }
