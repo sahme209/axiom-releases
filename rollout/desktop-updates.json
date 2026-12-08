@@ -20,6 +20,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Release 8, offer to everyone before Product Hunt"
+    },
+    "0.1.42": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Release 9: offer 0.1.42 to everyone before Product Hunt"
     }
   }
 }
