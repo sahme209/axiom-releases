@@ -15,6 +15,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Release 3 (Dec 6): website 9814fb2 and desktop 0.1.38 verified; offer to everyone"
+    },
+    "0.1.41": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Release 8, offer to everyone before Product Hunt"
     }
   }
 }
