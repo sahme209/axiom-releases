@@ -34,6 +34,11 @@
     "0.1.44": {
       "status": "live",
       "percent": 100
+    },
+    "0.1.45": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Release 0.1.45: offer to everyone (Samir, Dec 14)"
     }
   }
 }
