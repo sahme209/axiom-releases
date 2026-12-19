@@ -44,6 +44,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Release 13: desktop 0.1.47 offered to everyone (Samir, Dec 14)"
+    },
+    "0.1.50": {
+      "status": "live",
+      "percent": 100,
+      "reason": "release 15 to everyone"
     }
   }
 }
