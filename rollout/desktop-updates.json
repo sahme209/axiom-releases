@@ -64,5 +64,9 @@
       "status": "live",
       "percent": 100
     }
+  },
+  "screens": {
+    "status": "paused",
+    "reason": "New screens wait until the website release that they need is live"
   }
 }
