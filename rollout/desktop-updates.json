@@ -59,6 +59,10 @@
       "status": "live",
       "percent": 100,
       "reason": "Release 0.1.52 to everyone"
+    },
+    "0.1.54": {
+      "status": "live",
+      "percent": 100
     }
   }
 }
