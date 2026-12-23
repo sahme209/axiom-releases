@@ -66,7 +66,7 @@
     }
   },
   "screens": {
-    "status": "paused",
-    "reason": "New screens wait until the website release that they need is live"
+    "status": "live",
+    "reason": "Website da268944 is live and contains these screens"
   }
 }
