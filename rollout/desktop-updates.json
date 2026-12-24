@@ -65,8 +65,9 @@
       "percent": 100
     },
     "0.1.55": {
-      "status": "paused",
-      "reason": "Waiting for a look at the app on a Mac"
+      "status": "live",
+      "reason": "Looked at on a Mac, offered to everyone",
+      "percent": 100
     }
   },
   "screens": {
