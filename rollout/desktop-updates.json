@@ -63,6 +63,10 @@
     "0.1.54": {
       "status": "live",
       "percent": 100
+    },
+    "0.1.55": {
+      "status": "paused",
+      "reason": "Waiting for a look at the app on a Mac"
     }
   },
   "screens": {
