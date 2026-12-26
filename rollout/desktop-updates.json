@@ -68,6 +68,11 @@
       "status": "live",
       "reason": "Looked at on a Mac, offered to everyone",
       "percent": 100
+    },
+    "0.1.56": {
+      "status": "live",
+      "percent": 100,
+      "reason": "Tried on a Mac before release"
     }
   },
   "screens": {
