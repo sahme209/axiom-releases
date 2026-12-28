@@ -73,6 +73,11 @@
       "status": "live",
       "percent": 100,
       "reason": "Tried on a Mac before release"
+    },
+    "0.1.58": {
+      "status": "live",
+      "percent": 100,
+      "reason": "0.1.58 passed every check, offer to everyone"
     }
   },
   "screens": {
