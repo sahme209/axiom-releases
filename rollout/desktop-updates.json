@@ -82,6 +82,9 @@
   },
   "screens": {
     "status": "live",
-    "reason": "Website da268944 is live and contains these screens"
+    "reason": "Repaired in newer screens",
+    "pulled": [
+      "00793752335886790668fa5eae653dea5c7d8dce"
+    ]
   }
 }
